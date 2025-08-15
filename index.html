@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body {
+    background-color:black;    
+}
+
+.container{
+   display: flex; 
+   justify-content: center;
+   align-items: center;
+}
+
+/* h1{
+color: aliceblue;
+text-align: center;
+font-family: cursive;
+font-size: 4rem;
+color: transparent;
+animation: effect 0.8s linear infinite;
+}
+
+@keyframes effect {
+
+0%{
+    background: linear-gradient(white red);
+    -webkit-background-clip: text;
+}
+    
+} */
+
+.human-heart{
+margin: 5rem;
+-webkit-animation: 0.8s infinite humanbeat;
+animation: 0.8s infinite humanbeat
+}
+
+@-webkit-keyframes humanbeat {
+0% {
+     transform: scale(1);
+    }
+
+25% { 
+    transform: scale(1.1);
+}
+
+40% { transform: scale(1);}
+
+60% { transform: scale(1.1);
+}
+
+100% { transform: scale(1);}
+}
+
+
+
+@keyframes humanbeat {
+0% {
+     transform: scale(1);
+    }
+
+25% { 
+    transform: scale(1.1);
+}
+
+40% { transform: scale(1);}
+
+60% { transform: scale(1.1);
+}
+
+100% { transform: scale(1);}
+}
+    </style>
+</head>
+<body>
+   <div class="container">
+    <img src="211px-CoeurHumain_svg.gif" class="human-heart" alt="pic">
+   </div>
+   <div>
+    <!-- <h1>this is yours...</h1> -->
+   </div>
+</body>
+</html>
